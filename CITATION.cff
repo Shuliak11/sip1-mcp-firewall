@@ -1,19 +1,31 @@
 cff-version: 1.2.0
-message: "If you use SHULIAK SIP software or specifications in research or enterprise compliance, please cite the software and foundational specifications below."
-title: "SHULIAK SIP: Stateless Format-Preserving Pseudonymization, AST Quarantine, and Evidentiary AI Agent Security"
+message: "Cite SHULIAK SIP software and specs below."
+title: "SHULIAK SIP-1 v3.1.0: Zero-Egress MCP Firewall"
 type: software
 version: 3.1.0
 date-released: "2026-11-25"
 license: Apache-2.0
 url: "https://shuliak.dev"
 repository-code: "https://github.com/Shuliak11/sip1-mcp-firewall"
-doi: 10.5281/zenodo.24159380
+doi: 10.5281/zenodo.24650238
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24650238
+    description: "SIP-1 v3.1.0 Monograph"
+  - type: doi
+    value: 10.5281/zenodo.24650247
+    description: "SHULIAK Adversarial MCP Corpus 2026"
+  - type: doi
+    value: 10.5281/zenodo.24159380
+    description: "SIP-1 Foundational Monograph"
+  - type: swh
+    value: "swh:1:rev:4436228be8c4cf27c3e4992dd7cf765fd420fccb"
 keywords:
   - model-context-protocol
   - format-preserving-encryption
   - nist-ff1
   - zero-egress
-  - eu-ai-act
+  - information-flow-control
   - gdpr-compliance
 authors:
   - family-names: Shuliak
@@ -22,7 +34,7 @@ authors:
     orcid: "https://orcid.org/0009-0005-1272-0368"
 references:
   - type: standard
-    title: "Shuliak Isolation Protocol (SIP-1): Stateless Format-Preserving Pseudonymization and AST Quarantine for Local AI Agent Transports"
+    title: "Shuliak Isolation Protocol (SIP-1): Zero-Egress Format-Preserving Cryptographic Pseudonymization, Information-Flow Control, and JSON-RPC 2.0 Firewalling for AI and MCP Transports"
     authors:
       - family-names: Shuliak
         given-names: Dmitrii
@@ -30,13 +42,22 @@ references:
     month: 11
     institution:
       name: "Internet Engineering Task Force (IETF)"
-    number: "draft-shuliak-sip-zero-egress-00"
+    number: "draft-shuliak-sip-zero-egress-01"
     url: "https://datatracker.ietf.org/doc/draft-shuliak-sip-zero-egress/"
   - type: article
-    title: "Shuliak Isolation Protocol (SIP-1): Stateless Checksum-Invariant Format-Preserving Pseudonymization and Sub-Millisecond AST Sanitization"
+    title: "Shuliak Isolation Protocol (SIP-1 v3.1.0): Domain-Separated Format-Preserving Bijections and Prospective Information-Flow Control"
     authors:
       - family-names: Shuliak
         given-names: Dmitrii
     year: 2026
-    journal: "Elsevier SSRN Electronic Journal"
-    url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7704879"
+    doi: 10.5281/zenodo.24650238
+    journal: "CERN Zenodo / Elsevier SSRN #7767379"
+    url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7767379"
+  - type: data
+    title: "SHULIAK Adversarial MCP & Checksum Corpus"
+    authors:
+      - family-names: Shuliak
+        given-names: Dmitrii
+    year: 2026
+    doi: 10.5281/zenodo.24650247
+    url: "https://doi.org/10.5281/zenodo.24650247"

@@ -1,6 +1,8 @@
 # @shuliak-corp/sip1-mcp -- SHULIAK SIP-1 v3.1.0 Zero-Egress AI & MCP Firewall
 
-[![CERN Zenodo DOI](https://img.shields.io/badge/CERN_Zenodo_DOI-10.5281%2Fzenodo.24159380-0A66C2)](https://doi.org/10.5281/zenodo.24159380)
+[![CERN Zenodo DOI](https://img.shields.io/badge/CERN_Zenodo_DOI-10.5281%2Fzenodo.24650238-0A66C2)](https://doi.org/10.5281/zenodo.24650238)
+[![IETF Draft](https://img.shields.io/badge/IETF_Draft-draft--shuliak--sip--zero--egress--01-1D4ED8)](https://datatracker.ietf.org/doc/draft-shuliak-sip-zero-egress/)
+[![MCPServers.org](https://img.shields.io/badge/MCPServers.org-Verified_Listing-0F766E)](https://mcpservers.org/servers/shuliak11/sip1-mcp-firewall)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/16690/badge)](https://www.bestpractices.dev/en/projects/16690)
 [![npm version](https://img.shields.io/npm/v/@shuliak-corp/sip1-mcp.svg)](https://www.npmjs.com/package/@shuliak-corp/sip1-mcp)
 [![NIST CAVP](https://img.shields.io/badge/NIST_SP_800--38G_FF1-9%2F9_CAVP_Verified-059669)](https://shuliak.dev)
@@ -8,10 +10,11 @@
 **Zero-egress local JSON-RPC 2.0 STDIO firewall** built in pure Node.js >=20 ESM with **0 runtime dependencies**, **0 outbound network sockets**, and **251/251 deterministic OpenSSL & Red-Team tests passing**.
 
 - **Portal, Live Sandbox & Offline Verifier:** [https://shuliak.dev](https://shuliak.dev)
-- **IETF Internet-Draft:** [draft-shuliak-sip-zero-egress](https://datatracker.ietf.org/doc/draft-shuliak-sip-zero-egress/)
-- **CERN Zenodo Monograph:** [https://doi.org/10.5281/zenodo.24159380](https://doi.org/10.5281/zenodo.24159380)
-- **Elsevier SSRN #7704879:** [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7704879)
-- **Author ORCID:** [0009-0005-1272-0368](https://orcid.org/0009-0005-1272-0368) | **X:** [@Shuliak_dev](https://x.com/Shuliak_dev)
+- **IETF Internet-Draft:** [draft-shuliak-sip-zero-egress-01](https://datatracker.ietf.org/doc/draft-shuliak-sip-zero-egress/)
+- **CERN Zenodo v3.1.0 Monograph & Corpus:** [DOI 10.5281/zenodo.24650238](https://doi.org/10.5281/zenodo.24650238) | [Dataset 10.5281/zenodo.24650247](https://doi.org/10.5281/zenodo.24650247) | [Baseline 24159380](https://doi.org/10.5281/zenodo.24159380)
+- **Elsevier SSRN:** [Abstract #7767379](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7767379) & [#7704879](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7704879)
+- **Ecosystem & Archive:** [MCPServers.org](https://mcpservers.org/servers/shuliak11/sip1-mcp-firewall) | [Glama Grade A](https://glama.ai/mcp/servers/Shuliak11/sip1-mcp-firewall) | [Software Heritage SWHID](https://archive.softwareheritage.org/swh:1:rev:4436228be8c4cf27c3e4992dd7cf765fd420fccb)
+- **Author:** [ORCID 0009-0005-1272-0368](https://orcid.org/0009-0005-1272-0368) | [Google Scholar](https://scholar.google.com/citations?user=GrpUW9IAAAAJ) | **X:** [@Shuliak_dev](https://x.com/Shuliak_dev)
 
 <!-- mcp-name: io.github.Shuliak11/sip1-mcp-firewall -->
 
