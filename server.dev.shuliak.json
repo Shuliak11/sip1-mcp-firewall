@@ -1,0 +1,69 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "dev.shuliak/sip1-mcp",
+  "title": "SHULIAK SIP-1 Zero-Egress MCP Firewall",
+  "description": "Local zero-egress MCP firewall with NIST FF1 pseudonymization and AST prompt-injection defense",
+  "version": "3.1.0",
+  "websiteUrl": "https://shuliak.dev",
+  "repository": {
+    "url": "https://github.com/Shuliak11/sip1-mcp-firewall",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@shuliak-corp/sip1-mcp",
+      "version": "3.1.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SIP_LICENSE_KEY",
+          "description": "Optional offline Ed25519 SIP3 license key",
+          "format": "string",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/Shuliak11/sip1-mcp-firewall/releases/download/v3.1.0/sip1-enterprise-all-3.1.0.mcpb",
+      "version": "3.1.0",
+      "fileSha256": "2e11ee87e43553fb18cc4ecab1c79254220daadc13142277bc8a2161da883b86",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/Shuliak11/sip1-mcp-firewall/releases/download/v3.1.0/sip1-hipaa-clinical-3.1.0.mcpb",
+      "version": "3.1.0",
+      "fileSha256": "b28a7574c352a7ea8804c0ab161ee190fec1bd75431d36edbe58be0f7df974e7",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/Shuliak11/sip1-mcp-firewall/releases/download/v3.1.0/sip1-legal-tax-3.1.0.mcpb",
+      "version": "3.1.0",
+      "fileSha256": "1eb94c09d19dece7a2603bff763ac32fa099aa1d49aeb4e87c8bcabb9c42e7ea",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/Shuliak11/sip1-mcp-firewall/releases/download/v3.1.0/sip1-pci-dora-3.1.0.mcpb",
+      "version": "3.1.0",
+      "fileSha256": "6168d4f296df2da6a896df8e3437465d7cc084037ead1f52076c53762d5cdc7e",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
