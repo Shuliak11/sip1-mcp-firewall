@@ -25,7 +25,7 @@ jobs:
           registry-url: "https://registry.npmjs.org"
           package-manager-cache: false
       - name: Upgrade npm for OIDC Publishing
-        run: npm install -g npm@latest
+        run: npm install -g npm@12.2.3
       - name: Stage v3.1.0 release artifacts
         run: |
           set -euo pipefail
@@ -70,8 +70,10 @@ jobs:
           a="$(echo "$m" | sed 's/x86_64/amd64/')"
           a="$(echo "$a" | sed 's/aarch64/arm64/')"
           tar_nm="mcp-publisher_linux_${a}.tar.gz"
-          u="https://github.com/modelcontextprotocol/registry/releases/latest/download"
+          u="https://github.com/modelcontextprotocol/registry/releases/download/v1.8.21"
+          [ "$a" = "amd64" ] && exp="ca2e5b24e8fc2718be4bb58ab086b39b7d60c79840c24b2057bc3f36d6ab2a59" || exp="5ee87144125cd110c87901a464adad49c56ab10476ad86f66ba80c2d7425dfe7"
           curl -fsSLO "${u}/${tar_nm}"
+          echo "${exp}  ${tar_nm}" | sha256sum -c -
           tar xzf "${tar_nm}" mcp-publisher
           chmod +x mcp-publisher
           ./mcp-publisher validate
